@@ -120,3 +120,7 @@ main > section > h2 {
   color: white;
   clip-path: inset(0 calc(100% - var(--progress)) 0 0);
 }
+
+#lightbox .accordeon > details > summary {
+  cursor: pointer;
+}
