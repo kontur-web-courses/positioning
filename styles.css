@@ -66,6 +66,61 @@
 .modal-content {
     line-height: 1.5;
 }
+
+.accordion {
+    margin-top: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.accordion__item {
+    border-bottom: 1px solid #ddd;
+}
+
+.accordion__item:last-child {
+    border-bottom: none;
+}
+
+.accordion__checkbox {
+    display: none;
+}
+
+.accordion__header {
+    display: block;
+    padding: 12px 16px;
+    cursor: pointer;
+    font-weight: bold;
+    background-color: #f5f5f5;
+    user-select: none;
+}
+
+.accordion__header:hover {
+    background-color: #eee;
+}
+
+.accordion__arrow {
+    display: inline-block;
+    font-size: 12px;
+    margin-right: 8px;
+    transition: transform 0.2s ease;
+}
+
+.accordion__body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    padding: 0 16px;
+}
+
+.accordion__checkbox:checked + .accordion__header + .accordion__body {
+    max-height: 500px;
+    padding: 12px 16px;
+}
+
+.accordion__checkbox:checked + .accordion__header .accordion__arrow {
+    transform: rotate(90deg);
+}
+
 .logos-section {
     display: flex;
     gap: 40px;
