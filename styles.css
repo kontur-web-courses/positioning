@@ -60,7 +60,6 @@ body {
     transform: translate(-50%, -50%);
 }
 
-
 .logo-microsoft {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -89,4 +88,83 @@ body {
 
 .logo-microsoft__tile--yellow {
     background: #ffb900;
+}
+
+/* ===== ДОБАВЛЕННЫЕ СТИЛИ ДЛЯ МОДАЛЬНОГО ОКНА ===== */
+.modal-open-btn {
+    background: #1f3a4b;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.modal-open-btn:hover {
+    background: #0f2a38;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    visibility: hidden;
+    opacity: 0;
+    transition: visibility 0.2s, opacity 0.2s;
+    z-index: 1000;
+}
+
+.modal-overlay.active {
+    visibility: visible;
+    opacity: 1;
+}
+
+.modal-window {
+    width: 640px;
+    max-width: 90vw;
+    background: white;
+    position: relative;
+    padding: 28px 30px 32px;
+    transform: scale(0.95);
+    transition: transform 0.2s;
+}
+
+.modal-overlay.active .modal-window {
+    transform: scale(1);
+}
+
+.modal-title {
+    margin: 0 0 16px 0;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.modal-text {
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+.modal-close-btn {
+    display: block;
+    width: 100px;
+    height: 40px;
+    margin: 20px auto 0;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    background: #e0e0e0;
+    border: 1px solid #ccc;
+    text-align: center;
+    line-height: 38px;
+}
+
+.modal-close-btn:hover {
+    background: #ccc;
 }

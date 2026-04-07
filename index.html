@@ -28,6 +28,31 @@
             </div>
         </section>
     </main>
+
+    <div style="display: flex; justify-content: center; margin: 20px 0 40px;">
+        <button class="modal-open-btn" id="openModalBtn">Открыть модальное окно</button>
+    </div>
+
+    <div id="modalOverlay" class="modal-overlay">
+        <div class="modal-window">
+            <h2 class="modal-title">Модальное окно</h2>
+            <p class="modal-text">Фиксированная ширина 640px, высота подстраивается под контент.</p>
+            <p class="modal-text">Оверлей — затемнённый полупрозрачный фон.</p>
+            <p class="modal-text">Нажмите ESC или кликните вне окна, чтобы закрыть.</p>
+            <button class="modal-close-btn" id="closeModalBtn">Close</button>
+        </div>
+    </div>
+
     <script src="index.js"></script>
+    <script>
+        const overlay = document.getElementById('modalOverlay');
+        const openBtn = document.getElementById('openModalBtn');
+        const closeBtn = document.getElementById('closeModalBtn');
+
+        openBtn.onclick = () => overlay.classList.add('active');
+        closeBtn.onclick = () => overlay.classList.remove('active');
+        overlay.onclick = (e) => { if (e.target === overlay) overlay.classList.remove('active'); };
+        document.onkeydown = (e) => { if (e.key === 'Escape' && overlay.classList.contains('active')) overlay.classList.remove('active'); };
+    </script>
 </body>
 </html>
