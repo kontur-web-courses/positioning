@@ -1,0 +1,238 @@
+.logos-section {
+    display: flex;
+    gap: 40px;
+    padding: 20px;
+    align-items: flex-start;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    overflow: hidden;
+    position: relative
+}
+
+.logo-japan {
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.japan-circle {
+    width: 50px;
+    height: 50px;
+    background-color: #bc002d;
+    border-radius: 50%;
+}
+
+.logo-microsoft {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 4px;
+    padding: 8px;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+}
+
+.ms-square {
+    border-radius: 1px;
+}
+
+.ms-red {
+    background-color: #f25022;
+}
+
+.ms-green {
+    background-color: #7fba00;
+}
+
+.ms-blue {
+    background-color: #00a4ef;
+}
+
+.ms-yellow {
+    background-color: #ffb900;
+}
+
+.open-modal-btn {
+    display: block;
+    margin: 20px;
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #4a7c3f;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+}
+
+.open-modal-btn:hover {
+    background-color: #3d6835;
+}
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal {
+    position: relative;
+    width: 640px;
+    max-height: 90vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    background-color: #fff;
+    border-radius: 6px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.modal-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #333;
+    line-height: 1;
+}
+
+.modal-close:hover {
+    color: #000;
+}
+
+.modal-title {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.modal-content {
+    line-height: 1.5;
+}
+
+/* 3. Progress Bar */
+.progress-bar-wrapper {
+    margin: 20px 0;
+}
+
+.progress-bar {
+    position: relative;
+    width: 100%;
+    height: 40px;
+    background-color: #bbb;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-bar__fill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    background-color: #e00;
+    overflow: hidden;
+    z-index: 2;
+}
+
+.progress-bar__text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    font-weight: bold;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.progress-bar__text--dark {
+    color: #000;
+    z-index: 1;
+}
+
+.progress-bar__text--light {
+    color: #fff;
+}
+
+.progress-bar__fill .progress-bar__text--light {
+    width: 100%;
+}
+
+/* 5. Accordion */
+.accordion {
+    margin-top: 24px;
+}
+
+.accordion__item {
+    border: 1px solid #d8d8d8;
+    border-radius: 6px;
+    background-color: #fafafa;
+}
+
+.accordion__item + .accordion__item {
+    margin-top: 10px;
+}
+
+.accordion__checkbox {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.accordion__header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+}
+
+.accordion__arrow {
+    transition: transform 0.25s ease;
+}
+
+.accordion__body {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 16px;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+}
+
+.accordion__body p {
+    margin: 0;
+}
+
+.accordion__checkbox:checked + .accordion__header .accordion__arrow {
+    transform: rotate(90deg);
+}
+
+.accordion__checkbox:checked + .accordion__header + .accordion__body {
+    max-height: 220px;
+    padding: 0 16px 14px;
+}
