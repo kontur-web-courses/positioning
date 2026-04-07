@@ -45,3 +45,61 @@
     top: 10px;
     right: 10px;
 }
+.container {
+    display: flex;
+}
+
+.logo-container {
+    width: 200px;
+    height: 100px;
+    position: relative;
+    display: inline-flex;
+}
+
+.logo-microsoft {
+    width: 100px;
+    height: 100px;
+    position: relative;
+}
+
+.logo-atom {
+    width: 100px;
+    height: 100px;
+    position: relative;
+}
+
+.progress-bar {
+    position: relative;
+    background-color: lightgray;
+    width: 300px;
+    height: 25px;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.loading {
+    position: relative;
+    font-size: 20px;
+    font-family: sans-serif;
+    text-align: center;
+    z-index: 100;
+}
+
+.bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background-color: red;
+    z-index: 0;
+}
+
+.progress-button {
+    height: 50%;
+    position: relative;
+    display: flex;
+}

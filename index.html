@@ -22,6 +22,22 @@
     </div>
     <div class = overlay id = lightboxOverlay></div>
     <button id = openLightboxButton onclick="openLightbox()">Открыть lightbox</button>
+    <div class="container">
+        <div class="logo-container">
+            <img class="logo-microsoft" src="designs/logo6.png" alt="microsoft logo">
+            <img class="logo-atom" src="designs/logo7.png" alt="atom logo">
+        </div>
+
+        <div class="progress-bar">
+            <div class="loading">
+                Loading...
+            </div>
+            <div class="bar" id="bar"></div>
+        </div>
+        <button onclick="activateProgressBar()" class="progress-button" id="progress-button">
+            Активировать
+        </button>
+    </div>
     <script src="index.js"></script>
 </body>
 </html>
