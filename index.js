@@ -24,6 +24,24 @@ function activateProgressBarIteration() {
         const bar = document.getElementById('bar');
         progress += 3.5;
         bar.style.width = progress + '%';
+        const loading = document.getElementById('loading');
+        const progressBar = document.querySelector('.progress-bar');
+        updateLetterColors(loading, progressBar)
+
         setTimeout(activateProgressBarIteration, 75);
     }
+}
+
+function updateLetterColors(loadingElement, progressBarElement) {
+    const spans = loadingElement.querySelectorAll('span');
+    const progressBarWidth = progressBarElement.offsetWidth;
+    const currentProgress = progressBarWidth * (progress / 100);
+
+    spans.forEach((span, index) => {
+        const spanPosition = (progressBarWidth / spans.length) * index + (progressBarWidth / spans.length) / 2;
+
+        if (spanPosition < currentProgress) {
+            span.style.color = 'white';
+        }
+    });
 }
