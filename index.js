@@ -1,15 +1,18 @@
-/*
-    Изменить элементу цвет и ширину можно вот так:
-
-    const element = document.querySelector('.myElement');
-    element.style.color = 'red';
-    element.style.width = '300px';
-*/
-
-
 const element = document.querySelector('.progress-fill');
 const progressBar = document.querySelector('.progress-bar');
 const whiteText = document.querySelector('.progress-text-white');
+
+function startProgressBar() {
+    element.style.transition = 'none';
+    element.style.width = '0%';
+    whiteText.style.clipPath = 'inset(0 100% 0 0)';
+    
+    setTimeout(() => {
+        element.style.transition = 'width 3s';
+        element.style.width = '100%';
+        updateWhiteText();
+    }, 10);
+}
 
 function updateWhiteText() {
     const progressWidth = element.offsetWidth / progressBar.offsetWidth * 100;
@@ -19,10 +22,6 @@ function updateWhiteText() {
         requestAnimationFrame(updateWhiteText);
     }
 }
-
-element.style.width = '100%';
-
-updateWhiteText();
 
 const closeButton = document.querySelector('.modal-close');
 closeButton.addEventListener('click', () => {
@@ -40,10 +39,12 @@ openModalBtn.addEventListener('click', () => {
 
     modal.classList.remove('hidden');
     overlay.classList.remove('hidden');
+    
+    startProgressBar();
 });
 
 
-const logos = document.querySelectorAll('.logo');
+const logos = document.querySelectorAll('.logo-wrapper');
 logos.forEach(logo => {
     logo.addEventListener('click', () => {
         const modal = document.querySelector('.modal');
@@ -51,5 +52,7 @@ logos.forEach(logo => {
 
         modal.classList.remove('hidden');
         overlay.classList.remove('hidden');
+        
+        startProgressBar();
     });
 });
