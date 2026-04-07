@@ -53,25 +53,25 @@
 }
 
 .red {
-	background-color: #f25022;
+	background-color: #f3582e;
 }
 
 .green {
-	background-color: #7fbb00;
+	background-color: #6a9709;
 }
 
 .blue {
-	background-color: #00a4ef;
+	background-color: #0c93d1;
 }
 
 .yellow {
-	background-color: #ffb900;
+	background-color: #fcbe11;
 }
 
 .logo-target {
 	width: 90px;
 	height: 90px;
-	background-color: #e80018;
+	background-color: red;
 	border-radius: 50%;
 	display: flex;
 	justify-content: center;
@@ -101,7 +101,7 @@
 	left: 0;
 	width: 100%;
 	height: 100%;
-	background-color: rgba(0, 0, 0, 0.5);
+	background-color: gray;
 	display: flex;
 	justify-content: center;
 	align-items: center;
@@ -123,7 +123,7 @@
 	width: 640px;
 	background-color: white;
 	border-radius: 5px;
-	box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+	box-shadow: 0 0 10px gray;
 	padding: 20px;
 	opacity: 1;
 	transform: scale(1);
@@ -153,7 +153,7 @@
 }
 
 .modal-close:hover {
-	background-color: #f0f0f0;
+	background-color: lightgrey;
 }
 
 .modal-content {
@@ -168,7 +168,7 @@
 .progress-bar {
 	position: relative;
 	height: 30px;
-	background-color: #ddd;
+	background-color: lightgrey;
 	border-radius: 4px;
 	overflow: hidden;
 }
@@ -179,7 +179,7 @@
 	left: 0;
 	height: 100%;
 	width: 0%;
-	background-color: #ff0000;
+	background-color: red;
 	transition: width 3s;
 }
 
@@ -192,7 +192,7 @@
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	color: #000;
+	color: black;
 	z-index: 1;
 }
 
@@ -212,13 +212,13 @@
 
 .accordeon {
 	margin-top: 30px;
-	border: 1px solid #eee;
+	border: 1px solid whitesmoke;
 	border-radius: 4px;
 	overflow: hidden;
 }
 
 .accordeon-item {
-	border-bottom: 1px solid #eee;
+	border-bottom: 1px solid whitesmoke;
 }
 
 .accordeon-item:last-child {
@@ -235,7 +235,7 @@
 	display: block;
 	padding: 15px;
 	font-weight: bold;
-	background-color: #f5f5f5;
+	background-color: whitesmoke;
 	cursor: pointer;
 	position: relative;
 }
