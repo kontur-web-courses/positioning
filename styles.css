@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+}
+
+.logo-container {
+    display: flex;
+    gap: 20px;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    position: relative;
+}
+
+#logo1 {
+    background-image: url('designs/logo1.png');
+}
+
+#logo5 {
+    background-image: url('designs/logo5.png');
+}
