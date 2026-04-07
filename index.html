@@ -7,6 +7,43 @@
 </head>
 <body>
     <!--Верстать тут-->
+    <div class = lightbox id="lightbox">
+        <button id="closeLightboxButton" onclick="closeLightbox()">
+            x
+        </button>
+        <div class = lightboxContent>
+            <h1>
+                Заголовок lightBox
+            </h1>
+            <p>
+               Контент бокса
+            </p>
+        </div>
+    </div>
+    <div class = overlay id = lightboxOverlay></div>
+    <button id = openLightboxButton onclick="openLightbox()">Открыть lightbox</button>
+    <div class="container">
+        <div class="logo-container">
+            <div class="logo-4">
+                <div class="small-circle"></div>
+                <div class="average-circle"></div>
+                <div class="big-circle"></div>
+            </div>
+            <div class="logo-japan">
+                <div class="circle"></div>
+            </div>
+        </div>
+
+        <div class="progress-bar">
+            <div class="loading" id="loading">
+                <span>L</span><span>o</span><span>a</span><span>d</span><span>i</span><span>n</span><span>g</span><span>.</span><span>.</span><span>.</span>
+            </div>
+            <div class="bar" id="bar"></div>
+        </div>
+        <button onclick="activateProgressBar()" class="progress-button" id="progress-button">
+            Активировать
+        </button>
+    </div>
     <script src="index.js"></script>
 </body>
 </html>
