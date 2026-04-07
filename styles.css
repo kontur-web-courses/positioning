@@ -1,0 +1,41 @@
+.windowsLogo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+    width: 200px;
+    height: 200px;
+    margin: 30px 20px;
+    padding: 0;
+    background-color: transparent;
+}
+
+.square {
+    width: 100%;
+    height: 100%;
+}
+
+.square.red {
+    background-color: #F25022;   /* красный */
+}
+.square.green {
+    background-color: #7FBA00;   /* зелёный */
+}
+.square.blue {
+    background-color: #00A4EF;   /* синий */
+}
+.square.yellow {
+    background-color: #FFB900;   /* жёлтый */
+}
+
+.dotLogo{
+    width: 200px;
+    height: 200px;
+}
+
+.dot{
+    border-radius: 50%;
+    background-color: #BC002D;
+    width: 100%;
+    height: 100%;
+}
