@@ -1,0 +1,55 @@
+.rect{
+    width: 300px;
+    height: 150px;
+    background-color: rgb(190, 189, 189);
+    position: relative; 
+}
+.rect1{
+    width: 300px;
+    height: 20%;
+    background-color: rgb(94, 93, 93);
+    position: relative; 
+    top: 40%;
+    
+}
+
+
+
+.rect2{
+    width: 35%;
+    height: 100%;
+    background-color: red;
+    position: absolute; 
+
+    
+    z-index: 1;
+}
+
+.text{
+    color: white;
+    display: flex;
+    font-size: 25px;
+    position: absolute;
+    left: 91px;
+    align-items: center;
+    
+    
+    font-family: Arial, Helvetica, sans-serif;
+    z-index: 2;
+    
+}    
+
+.text1{
+    color: black;
+    display: flex;
+    font-size: 25px;
+    position: absolute;
+    left:104px;
+    align-items: center;
+    
+    
+    font-family: Arial, Helvetica, sans-serif;
+    z-index: 2;
+    
+}    
+
