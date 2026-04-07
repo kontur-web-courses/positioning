@@ -1,7 +1,11 @@
-/*
-    Изменить элементу цвет и ширину можно вот так:
+// Task 2
+(() => {
+  const lightboxWrap = document.getElementById("lightbox-wrap");
+  document.getElementById("open-lightbox").addEventListener("click", () => {
+    lightboxWrap.classList.add("active");
+  });
 
-    const element = document.querySelector('.myElement');
-    element.style.color = 'red';
-    element.style.width = '300px';
-*/
+  document.getElementById("close-lightbox").addEventListener("click", () => {
+    lightboxWrap.classList.remove("active");
+  });
+})();

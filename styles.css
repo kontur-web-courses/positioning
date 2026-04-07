@@ -50,3 +50,49 @@ main > section > h2 {
 #task-1 .img-electron {
   transform: scale(0.48);
 }
+
+#task-2 #lightbox-wrap {
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+#task-2 #lightbox-wrap.active {
+  display: flex;
+}
+
+#task-2 #lightbox {
+  position: relative;
+  box-sizing: border-box;
+  width: 600px;
+  padding: 16px;
+  background-color: white;
+  font-family: fantasy;
+  font-size: 20px;
+  line-height: 24px;
+  border-radius: 16px;
+}
+
+#task-2 #close-lightbox {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 22px;
+  border: none;
+  background-color: rgb(255, 189, 202);
+  text-align: center;
+  aspect-ratio: 1 / 1;
+  vertical-align: middle;
+  cursor: pointer;
+  border-radius: 16px;
+}
+
+#task-2 #close-lightbox:hover {
+  background-color: rgb(255, 0, 0);
+}
