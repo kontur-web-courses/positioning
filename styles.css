@@ -151,3 +151,27 @@ body {
     color: black;
 }
 
+.accordion-hidden {
+    display: none;
+}
+
+.accordion-header {
+    display: block;
+    background: grey;
+    padding: 10px;
+    cursor: pointer;
+    border: 1px solid white;
+    font-weight: bold;
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    background: white;
+    border-top: none;
+}
+
+.accordion-hidden:checked + .accordion-header + .accordion-content {
+    max-height: 200px;
+}
+
