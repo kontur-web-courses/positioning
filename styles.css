@@ -1,0 +1,193 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+}
+
+.logos {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+}
+
+.logo-box {
+    width: 100px;
+    height: 100px;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid #ccc;
+    background: #fff;
+}
+
+.logo-mickey .mickey-head {
+    width: 62px;
+    height: 62px;
+    background: #000;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 2px;
+    left: 19px;
+}
+
+.logo-mickey .mickey-ear-left {
+    width: 30px;
+    height: 30px;
+    background: #000;
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;
+    left: 4px;
+}
+
+.logo-mickey .mickey-ear-right {
+    width: 30px;
+    height: 30px;
+    background: #000;
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;
+    right: 4px;
+}
+
+.logo-microsoft {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 4px;
+    padding: 22px;
+}
+
+.ms-square {
+    border-radius: 2px;
+}
+
+.ms-red {
+    background: #f25022;
+}
+
+.ms-green {
+    background: #7fba00;
+}
+
+.ms-blue {
+    background: #00a4ef;
+}
+
+.ms-yellow {
+    background: #ffb900;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal.hidden {
+    display: none;
+}
+
+.modal-content {
+    position: relative;
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    width: 400px;
+    text-align: center;
+}
+
+.modal-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.modal-close:hover {
+    opacity: 0.6;
+}
+
+.progress-container {
+    position: relative;
+    width: 100%;
+    height: 40px;
+    background: #ccc;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 0%;
+    background: red;
+}
+
+.progress-text {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: white;
+    mix-blend-mode: difference;
+}
+
+.accordion {
+    text-align: left;
+    margin-top: 24px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.accordion-toggle {
+    display: none;
+}
+
+.accordion-item + .accordion-item {
+    border-top: 1px solid #ccc;
+}
+
+.accordion-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    background: #e8e8e8;
+    cursor: pointer;
+    user-select: none;
+}
+
+.accordion-header::before {
+    content: '▶';
+    font-size: 11px;
+    display: inline-block;
+}
+
+.accordion-toggle:checked ~ .accordion-header::before {
+    content: '▼';
+}
+
+.accordion-body {
+    display: none;
+    padding: 12px 16px;
+    border-top: 1px solid #ccc;
+}
+
+.accordion-body p {
+    margin: 0;
+}
+
+.accordion-toggle:checked ~ .accordion-body {
+    display: block;
+}

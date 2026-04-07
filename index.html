@@ -6,7 +6,58 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!--Верстать тут-->
-    <script src="index.js"></script>
+
+<section class="logos">
+    <div class="logo-box logo-mickey">
+        <div class="mickey-ear-left"></div>
+        <div class="mickey-ear-right"></div>
+        <div class="mickey-head"></div>
+    </div>
+    <div class="logo-box logo-microsoft">
+        <div class="ms-square ms-red"></div>
+        <div class="ms-square ms-green"></div>
+        <div class="ms-square ms-blue"></div>
+        <div class="ms-yellow ms-square"></div>
+    </div>
+</section>
+
+<button id="openModal">Открыть модальное окно</button>
+
+<div class="modal hidden" id="modal">
+    <div class="modal-content">
+        <button class="modal-close" id="closeModal">&#x2715;</button>
+        <h3>Загрузка</h3>
+        <div class="progress-container">
+            <div class="progress-bar"></div>
+            <div class="progress-text">Loading...</div>
+        </div>
+
+        <div class="accordion">
+            <div class="accordion-item">
+                <input type="checkbox" id="acc1" class="accordion-toggle">
+                <label for="acc1" class="accordion-header">Секция 1</label>
+                <div class="accordion-body">
+                    <p>Метаморфозы любви, как правило, отражают онтологический husserlian тезис о феноменологии. Субъект адаптации, следовательно, решительно устраняет трансцендентальный знак.</p>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <input type="checkbox" id="acc2" class="accordion-toggle">
+                <label for="acc2" class="accordion-header">Секция 2</label>
+                <div class="accordion-body">
+                    <p>Натурфилософия, вопреки мнению Канта, индуцирует культ Мардука. Бытие, по определению, реально транслирует структурализм.</p>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <input type="checkbox" id="acc3" class="accordion-toggle">
+                <label for="acc3" class="accordion-header">Секция 3</label>
+                <div class="accordion-body">
+                    <p>Гедонизм, как правило, индуцирует экзистенциальный закон внешнего мира. Дедукция понимает из этого типичный катарсис.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="index.js"></script>
 </body>
 </html>
