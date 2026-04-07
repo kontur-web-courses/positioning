@@ -6,7 +6,47 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!--Верстать тут-->
+    <div class="page">
+        <div class="logos">
+            <div class="logos__item">
+                <div class="logo-circle"></div>
+            </div>
+
+            <div class="logos__item">
+                <div class="logo-windows">
+                    <div class="logo-windows__part logo-windows__part--1"></div>
+                    <div class="logo-windows__part logo-windows__part--2"></div>
+                    <div class="logo-windows__part logo-windows__part--3"></div>
+                    <div class="logo-windows__part logo-windows__part--4"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="lightbox-demo">
+            <button class="open-modal-button" type="button">Открыть модальное окно</button>
+        </div>
+    </div>
+
+    <div class="lightbox">
+        <div class="lightbox__overlay"></div>
+
+        <div class="lightbox__modal">
+            <button class="lightbox__close" type="button" aria-label="Закрыть">×</button>
+
+            <h2 class="lightbox__title">Модальное окно</h2>
+            <p class="lightbox__text">После открытия окна запускается прогресс-бар.</p>
+
+            <div class="progress">
+                <div class="progress__fill"></div>
+
+                <div class="progress__label">
+                    <span class="progress__text progress__text--black">Loading...</span>
+                    <span class="progress__text progress__text--white">Loading...</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="index.js"></script>
 </body>
 </html>
