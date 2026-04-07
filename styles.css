@@ -1,0 +1,177 @@
+.logo-container {
+    width: 100px;
+    height: 100px;
+    background-color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.mickey-head, .mickey-ear {
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.mickey-head {
+    width: 60px;
+    height: 60px;
+    bottom: 5px;
+    left: 20px;
+    z-index: 2;
+}
+
+.mickey-ear {
+    width: 38px;
+    height: 38px;
+    top: 10px;
+}
+
+.mickey-ear.left {
+    left: 8px;
+}
+
+.mickey-ear.right {
+    right: 8px;
+}
+
+.logo-container2 {
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border: 1px solid #ddd;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;}
+
+.red_block {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #bc002d;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+#openModal {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+.overlay.active {
+    display: block;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 640px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    padding: 20px;
+}
+
+.modal.active {
+    display: block;
+}
+
+.modal-close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: gray;
+    line-height: 1;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+}
+
+.modal-close:hover {
+    color: black;
+}
+
+.modal-content {
+    margin-top: 20px;
+}
+
+.progress-bar {
+    position: relative;
+    height: 40px;
+    background-color: gray;
+    overflow: hidden;
+}
+
+.progress-fill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 0%;
+    background-color: red;
+    overflow: hidden;
+}
+
+.progress-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 16px;
+    color: black;
+}
+
+.accordion-hidden {
+    display: none;
+}
+
+.accordion-header {
+    display: block;
+    background: grey;
+    padding: 10px;
+    cursor: pointer;
+    border: 1px solid white;
+    font-weight: bold;
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    background: white;
+    border-top: none;
+}
+
+.accordion-hidden:checked + .accordion-header + .accordion-content {
+    max-height: 200px;
+}
+
