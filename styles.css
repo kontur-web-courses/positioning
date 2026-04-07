@@ -1,3 +1,4 @@
+/* Общие стили */
 * {
     margin: 0;
     padding: 0;
@@ -19,22 +20,95 @@ body {
     gap: 20px;
 }
 
-.logo {
+/* Логотип Микки Мауса */
+.logo-mickey {
     width: 100px;
     height: 100px;
-    background-size: cover;
-    background-position: center;
-    overflow: hidden;
     position: relative;
 }
 
-#logo1 {
-    background-image: url('designs/logo1.png');
+.logo-mickey .head {
+    width: 60px;
+    height: 60px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
-#logo5 {
-    background-image: url('designs/logo5.png');
+.logo-mickey .ear {
+    width: 40px;
+    height: 40px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 10px;
 }
+
+.logo-mickey .left {
+    left: 5px;
+}
+
+.logo-mickey .right {
+    right: 5px;
+}
+
+.logo-target {
+    width: 90px;
+    height: 90px;
+    background-color: red;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.target-white-ring {
+    width: 60px;
+    height: 60px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.target-center {
+    width: 30px;
+    height: 30px;
+    background-color: red;
+    border-radius: 50%;
+}
+
+.head {
+    width: 80px; /* Уменьшаем голову для пропорциональности */
+    height: 80px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 20px; /* Смещаем вниз */
+    left: 20px; /* Центрируем относительно родительского контейнера */
+}
+
+.ear {
+    width: 40px; /* Уменьшаем размер ушей */
+    height: 40px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+}
+
+.left {
+    left: -20px; /* Смещаем влево */
+}
+
+.right {
+    right: -20px; /* Смещаем вправо */
+}
+
 
 #openModalBtn {
     padding: 12px 24px;
@@ -45,7 +119,6 @@ body {
     cursor: pointer;
 }
 
-/* Оверлей */
 .modal-overlay {
     position: fixed;
     top: 0;
@@ -66,7 +139,6 @@ body {
     opacity: 1;
 }
 
-/* Модальное окно */
 .modal {
     width: 640px;
     max-width: 90%;
@@ -103,7 +175,6 @@ body {
     padding: 32px 24px;
 }
 
-/* Прогресс-бар */
 .progress-container {
     margin: 20px 0;
 }

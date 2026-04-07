@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
         resetProgress();
 
-        const duration = 3000; // 3 секунды
+        const duration = 3000;
         const startTime = performance.now();
 
         function update(currentTime) {
