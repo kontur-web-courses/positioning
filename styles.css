@@ -1,0 +1,148 @@
+/* Базовые стили для страницы */
+
+#open-modal-btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+}
+
+#open-modal-btn:hover { background-color: #45a049; }
+
+.modal-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.hidden { display: none !important; }
+
+.modal-window {
+    width: 640px;
+    background-color: #fff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    position: relative;
+    padding: 20px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px; right: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #aaa;
+    cursor: pointer;
+    background: none;
+    border: none;
+    line-height: 1;
+}
+
+.close-btn:hover { color: #000; }
+
+.modal-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+}
+
+.logo-class {
+    width: 100px;
+    height: 100px;
+    border: 1px solid #eee;
+    display: inline-block;
+    margin: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.logo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.progress-container {
+    position: relative;
+    width: 100%;
+    height: 60px;
+    margin: 20px 0;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    overflow: hidden;
+}
+
+.progress-label {
+    position: absolute;
+    width: 600px;
+    height: 100%;
+    line-height: 60px;
+    text-align: center;
+    display: block;
+}
+
+.progress-bg {
+    width: 100%;
+    height: 100%;
+    background-color: #c0c0c0;
+}
+
+.label-dark {
+    color: #000000;
+}
+
+.progress-fill {
+    position: absolute;
+    top: 0; left: 0;
+    height: 100%;
+    background-color: #ff0000;
+    overflow: hidden;
+}
+
+.label-light {
+    color: #ffffff;
+}
+
+.accordion-input {
+    display: none;
+}
+
+.accordion-label {
+    display: block;
+    padding: 12px 15px;
+    background-color: #f1f1f1;
+    cursor: pointer;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+    user-select: none;
+    position: relative;
+}
+
+
+.accordion-label:hover {
+    background-color: #e9ecef;
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 15px;
+    background-color: #fff;
+    opacity: 0;
+}
+
+.accordion-input:checked ~ .accordion-content {
+    max-height: 500px;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    opacity: 1;
+}
