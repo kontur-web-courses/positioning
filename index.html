@@ -6,10 +6,31 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="logo-container">
-    <div class="logo" id="logo1"></div>
-    <div class="logo" id="logo5"></div>
-</div>
-<script src="index.js"></script>
+    <div class="logo-container">
+        <div class="logo" id="logo1"></div>
+        <div class="logo" id="logo5"></div>
+    </div>
+
+    <button id="openModalBtn">Открыть модальное окно</button>
+
+    <!-- модальное окно -->
+    <div id="modalOverlay" class="modal-overlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>Загрузка</h2>
+                <button id="closeModalBtn" class="close-btn">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="progress-container">
+                    <div class="progress-bg">
+                        <div class="progress-fill" id="progressFill"></div>
+                        <div class="progress-text progress-text-black">Loading...</div>
+                        <div class="progress-text progress-text-white" id="whiteText">Loading...</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
 </body>
 </html>

@@ -5,11 +5,13 @@
 }
 
 body {
+    font-family: 'Segoe UI', 'Roboto', system-ui, -apple-system, sans-serif;
     display: flex;
     justify-content: center;
     align-items: center;
     height: 100vh;
     background-color: #f4f4f4;
+    gap: 40px;
 }
 
 .logo-container {
@@ -32,4 +34,122 @@ body {
 
 #logo5 {
     background-image: url('designs/logo5.png');
+}
+
+#openModalBtn {
+    padding: 12px 24px;
+    font-size: 18px;
+    background: #a634db;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Оверлей */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.2s;
+}
+
+.modal-overlay.active {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Модальное окно */
+.modal {
+    width: 640px;
+    max-width: 90%;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    border-bottom: 1px solid #eee;
+}
+
+.modal-header h2 {
+    font-size: 24px;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #999;
+}
+
+.close-btn:hover {
+    color: #e74c3c;
+}
+
+.modal-body {
+    padding: 32px 24px;
+}
+
+/* Прогресс-бар */
+.progress-container {
+    margin: 20px 0;
+}
+
+.progress-bg {
+    position: relative;
+    background-color: #b0b0b0;
+    height: 48px;
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 0%;
+    background-color: #e63946;
+    border-radius: 24px;
+    transition: width 0.05s linear;
+    z-index: 1;
+}
+
+.progress-text {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 1px;
+    pointer-events: none;
+}
+
+.progress-text-black {
+    color: black;
+    z-index: 2;
+}
+
+.progress-text-white {
+    color: white;
+    z-index: 3;
+    clip-path: inset(0 100% 0 0);
 }
