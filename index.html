@@ -6,6 +6,22 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <!--Верстать тут-->
+    <div class = lightbox id="lightbox">
+        <button id="closeLightboxButton" onclick="closeLightbox()">
+            x
+        </button>
+        <div class = lightboxContent>
+            <h1>
+                Заголовок lightBox
+            </h1>
+            <p>
+               Контент бокса
+            </p>
+        </div>
+    </div>
+    <div class = overlay id = lightboxOverlay></div>
+    <button id = openLightboxButton onclick="openLightbox()">Открыть lightbox</button>
     <div class="container">
         <div class="logo-container">
             <div class="logo-4">
