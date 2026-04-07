@@ -36,9 +36,6 @@
     background-color: #e0e0e0;
     border-radius: 5px;
     overflow: hidden;
-    font-family: Arial, sans-serif;
-    font-weight: bold;
-    font-size: 18px;
     line-height: 40px;
     text-align: center;
 }
@@ -53,13 +50,10 @@
 
 .progress-fill {
     position: absolute;
-    top: 0;
-    left: 0;
     height: 100%;
     background-color: red;
     overflow: hidden;
     z-index: 2;
-    transition: width 0.3s ease;
 }
 
 .progress-text-white {
