@@ -6,7 +6,54 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!--Верстать тут-->
+    <img src="/designs/logo1.png" alt="logo1">
+    <img src="/designs/logo2.png" alt="logo2">
+    <button class="lightbox__open">Открыть модальное окно</button>
+
+    <div class="lightbox" style="display: none;">
+        <div class="lightbox-content">
+            <button class="lightbox__close">✕</button>
+            <h1>That's all, folks</h1>
+            <p>Бла бла бал. Здесь может быть любой контент. Высота подстраивается автоматически.</p>
+            <p>Добавьте ещё текста, чтобы проверить, что высота действительно подстраивается.</p>
+            <div class="progress">
+                <div class="prog">Loading...</div>
+                <div class="prog-load"><div class="prog-load-text">Loading...</div></div>
+            </div>
+
+            <div class="accordion">
+
+                <div class="accordion-item">
+                    <input type="checkbox" id="section1" class="accordion-input">
+                    <label for="section1" class="accordion-label">Section 1</label>
+                    <div class="accordion-content">
+                        <p>amoma</p>
+                        <ul>
+                            <li>List item one</li>
+                            <li>List item two</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <input type="checkbox" id="section2" class="accordion-input">
+                    <label for="section2" class="accordion-label">Section 2</label>
+                    <div class="accordion-content">
+                        <p>dfdfsdd dfsdfds</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <input type="checkbox" id="section3" class="accordion-input">
+                    <label for="section3" class="accordion-label">Section 3</label>
+                    <div class="accordion-content">
+                        <p>fdsfdsfkn jfkldnskf kldsflk</p>
+                    </div>
+                </div>
+        </div>
+    </div>
+    </div>
+
     <script src="index.js"></script>
 </body>
 </html>
