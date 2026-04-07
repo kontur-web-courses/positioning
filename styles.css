@@ -1,0 +1,22 @@
+.task1{
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.square{
+    position: absolute;
+    border: solid red;
+    width: 100px;
+    height: 100px;
+}
+
+.japan{
+    display: inline-block;
+    border: 3px solid black;
+    transform: translate(-70px, -42px) scale(0.3);
+
+}
+
+.bunny{
+    transform: translate(-947px, -780px) scale(0.05);
+}
