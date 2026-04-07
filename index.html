@@ -6,7 +6,39 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!--Верстать тут-->
+<div class="logo-container">
+    <div class="logo-target">
+        <div class="target-white-ring">
+            <div class="target-center"></div>
+        </div>
+    </div>
+    <div class="logo-mickey">
+        <div class="head"></div>
+        <div class="ear left"></div>
+        <div class="ear right"></div>
+    </div>
+</div>
+
+
+<button id="openModalBtn">Открыть модальное окно</button>
+
+    <div id="modalOverlay" class="modal-overlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>Загрузка</h2>
+                <button id="closeModalBtn" class="close-btn">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="progress-container">
+                    <div class="progress-bg">
+                        <div class="progress-fill" id="progressFill"></div>
+                        <div class="progress-text progress-text-black">Loading...</div>
+                        <div class="progress-text progress-text-white" id="whiteText">Loading...</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
     <script src="index.js"></script>
 </body>
 </html>
