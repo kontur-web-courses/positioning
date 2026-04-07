@@ -91,3 +91,45 @@
 .bunny{
     transform: translate(-947px, -780px) scale(0.05);
 }
+
+.progress-bar {
+    position: relative;
+    width: 100%;
+    height: 32px;
+    background: #bfbfbf;
+    border: 1px solid #999;
+    overflow: hidden;
+    margin: 16px 0;
+}
+
+.progress-fill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 45%;
+    background: #d62828;
+    z-index: 1;
+}
+
+.progress-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.progress-text-back {
+    color: #000;
+}
+
+.progress-text-front {
+    color: #fff;
+    z-index: 3;
+    clip-path: inset(0 55% 0 0);
+}
