@@ -1,12 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <title>Практика позиционирования</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!--Верстать тут-->
+    <div class="target-logo"></div>
+    <div class="wrapper1">
+        <section class="wrapper">
+            <div class="block1"></div>
+            <div class="block2"></div>
+        </section>
+        <section class="wrapper">
+            <div class="block3"></div>
+            <div class="block4"></div>
+        </section>
+    </div>
+    <button onclick="openWindow()">Открыть модальное окно</button>
+    <div class="overlay">
+        <div class="lightbox">
+            <div class="progress-container">
+                <div class="progress-bg">
+                    <span>Loading...</span>
+                </div>
+
+                <div class="progress-bar">
+                    <span>Loading...</span>
+                </div>
+            </div>
+            <button class="lightbox-close" onclick="closeWindow()">X</button>
+            <div class="tab">
+                <input type="checkbox" id="tab-1" name="tab-group-1">
+                <label for="tab-1" class="tab-title">Нюша</label>
+                <section class="tab-content">Нюша — свинка розового цвета с сердечками более тёмного оттенка на боках. У неё тёмно-розовые копытца и красные тени для век. Повседневно она ходит с ярко-красной косой, к которой прикреплён бантик-ромашка, но иногда свинка меняет причёску.</section>
+            </div>
+            <div class="tab">
+                <input type="checkbox" id="tab-2" name="tab-group-1">
+                <label for="tab-2" class="tab-title">Крош</label>
+                <section class="tab-content">Крош — один из главных персонажей мультипликационной франшизы «Смешарики», весёлый и энергичный кролик мужского пола, живущий в Ромашковой долине вместе с другими Смешариками. Символ 2011 и 2023 годов.</section>
+            </div>
+            <div class="tab">
+                <input type="checkbox" id="tab-3" name="tab-group-1">
+                <label for="tab-3" class="tab-title">Ежик</label>
+                <section class="tab-content">Ёжик — один из главных персонажей мультипликационной франшизы «Смешарики», застенчивый ёж мужского пола, живущий в стране смешариков. Любит коллекционировать кактусы и фантики от конфет. Его лучший друг — Крош.</section>
+            </div>
+        </div>
+    </div>
     <script src="index.js"></script>
 </body>
 </html>
