@@ -1,0 +1,22 @@
+.container {
+    display: flex;
+}
+
+.logo-container {
+    width: 200px;
+    height: 100px;
+    position: relative;
+    display: inline-flex;
+}
+
+.logo-microsoft {
+    width: 100px;
+    height: 100px;
+    position: relative;
+}
+
+.logo-atom {
+    width: 100px;
+    height: 100px;
+    position: relative;
+}
