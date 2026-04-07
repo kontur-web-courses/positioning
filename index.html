@@ -1,12 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <title>Практика позиционирования</title>
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-    <!--Верстать тут-->
+    <div class="container">
+        <div class="square logo-japan">
+            <div class="logo-japan__circle"></div>
+        </div>
+        <div class="square windows">
+            <div class="windows__cube windows__cube1"></div>
+            <div class="windows__cube windows__cube2"></div>
+            <div class="windows__cube windows__cube3"></div>
+            <div class="windows__cube windows__cube4"></div>
+        </div>
+    </div>
+
+    <button class="btn" id="openBtn">Открыть модальное окно</button>
+
+    <div class="overlay" id="overlay">
+        <div class="modal">
+            <h2>Header</h2>
+            <p>ловииоавиоватоитватдтдвалттлвамлтватлд мыоаозвытлзатвлдыатлдвытдатдвылдтатлдвыатлдвытлдатлд
+                атлдвыдтлавтлдыатлдвытлдатлдвытлдавтлыдатлвытлдатлвылтатл
+                атлдывтлдавытлдатлвытлавтлыдатлвылтдатлдвытлалвтыдлатдвытлажыавлта аьвыьджавджыаьдвыьдаджвы
+                твитлщвпитваитлшатлшлтл тлптлваитлдпптлдитлдптилдпадлитлдпалдт тлптлдватлдватлдптлдватлпдватлдптлдва</p>
+
+            <div class="load">
+                <span class="load-text load-text--black">Loading...</span>
+                <div class="redbar" id="progressBar">
+                    <span class="load-text load-text--white">Loading...</span>
+                </div>
+            </div>
+            
+            <div class = "accordion">
+                <div class="accordion_item">
+                    <input type="checkbox" id="section1" class="accordion_checkbox">
+                    <label for="section1" class="accordion_label">Section 1</label>
+                    <div class="accordion_content">
+                        бебебе бабаба
+                    </div>
+                </div>
+                <div class="accordion_item">
+                    <input type="checkbox" id="section2" class="accordion_checkbox">
+                    <label for="section2" class="accordion_label">Section 2</label>
+                    <div class="accordion_content">
+                        бебебе бабаба
+                    </div>
+                </div>
+                <div class="accordion_item">
+                    <input type="checkbox" id="section3" class="accordion_checkbox">
+                    <label for="section3" class="accordion_label">Section 3ч</label>
+                    <div class="accordion_content">
+                        бебебе бабаба
+                    </div>
+                </div>
+            </div>
+            <button class="close" id="closeBtn">Close</button>
+        </div>
+    </div>
+
     <script src="index.js"></script>
 </body>
+
 </html>
