@@ -1,3 +1,74 @@
+.modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 1000;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    position: relative;
+    width: 320px;
+    max-width: 90%;
+    height: auto;
+    background: #fff;
+    border: 1px solid #bfbfbf;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+    padding: 14px 16px 16px;
+    box-sizing: border-box;
+}
+
+.modal-content h2 {
+    margin: 0 0 10px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #222;
+}
+
+.modal-content p {
+    margin: 0 0 12px;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #333;
+}
+
+.modal-window-button,
+.close-modal-btn {
+    padding: 4px 10px;
+    font-size: 13px;
+    color: #fff;
+    background: #7fbf6a;
+    border: 1px solid #6aa657;
+    cursor: pointer;
+}
+
+.close-modal-btn:hover {
+    background: #6fad59;
+}
+
+.modal-close {
+    position: absolute;
+    top: 6px;
+    right: 8px;
+    background: transparent;
+    border: none;
+    font-size: 22px;
+    line-height: 1;
+    color: #666;
+    cursor: pointer;
+    padding: 0;
+}
+
+.modal-close:hover {
+    color: #000;
+}
+
 .task1{
     display: flex;
     flex-direction: row-reverse;
