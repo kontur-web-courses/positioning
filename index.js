@@ -3,7 +3,7 @@ const modal = document.getElementById('Modal');
 const closeModalBtn = document.querySelector('.close-modal-btn');
 const closeIcon = document.querySelector('.modal-close');
 
-modalWindowButton.addEventListener('click', () => {
+modalWindowButton.addEventListener('click', ()   => {
     modal.style.display = 'flex';
     startProgressBar()
 });
