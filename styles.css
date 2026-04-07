@@ -28,6 +28,46 @@
     justify-content: center;
     align-items: center;
 }
+
+.progress-container {
+    position: relative;
+    width: 100%;
+    height: 40px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 40px;
+    text-align: center;
+}
+
+.progress-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    color: black;
+    z-index: 1;
+}
+
+.progress-fill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background-color: red;
+    overflow: hidden;
+    z-index: 2;
+    transition: width 0.3s ease;
+}
+
+.progress-text-white {
+    width: 640px;
+    color: white;
+    text-align: center;
+}
+
 .windowsLogo {
     display: grid;
     grid-template-columns: 1fr 1fr;
