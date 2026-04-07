@@ -7,7 +7,6 @@
 </head>
 <body>
 
-<!-- Контейнер 100x100 для логотипа -->
 <div class="logo-container">
     <div class="mickey">
         <div class="mickey-head"></div>
@@ -22,6 +21,21 @@
         <div class="white"></div>
     </div>
 </div>
+
+<button id="openModal">Открыть модальное окно</button>
+<div class="overlay" id="overlay"></div>
+
+<div class="modal" id="modal">
+    <button class="modal-close" id="closeModal">&times;</button>
+
+    <div class="modal-content">
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+            <div class="progress-text">Loading...</div>
+        </div>
+    </div>
+</div>
+<script src="index.js"></script>
 
 </body>
 </html>
