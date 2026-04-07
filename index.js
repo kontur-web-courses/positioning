@@ -1,26 +1,28 @@
 function animateProgressBar() {
+    const progressBar = document.querySelector('.progress');
     const progressValue = document.querySelector('.progress__value');
     
-    if (!progressValue) {
-        console.error('Элемент .progress__value не найден');
+    if (!progressBar || !progressValue) {
+        console.error('Элементы прогресс-бара не найдены');
         return;
     }
     
     progressValue.style.width = '0%';
-    progressValue.style.backgroundColor = '#ff0000';
+    progressBar.style.setProperty('--progress-width', '0%');
     
     const duration = 3000;
     const startTime = performance.now();
     
     function updateProgress(currentTime) {
         const elapsed = currentTime - startTime;
-        const progress = Math.min(elapsed / duration, 1);
+        const progressRatio = Math.min(elapsed / duration, 1);
         
-        const percent = progress * 100;
+        const percent = progressRatio * 100;
         
         progressValue.style.width = percent + '%';
+        progressBar.style.setProperty('--progress-width', percent + '%');
         
-        if (progress < 1) {
+        if (progressRatio < 1) {
             requestAnimationFrame(updateProgress);
         }
     }
@@ -35,7 +37,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (openModalBtn && modalOverlay) {
         openModalBtn.addEventListener('click', () => {
             modalOverlay.classList.add('active');
-            setTimeout(animateProgressBar, 100);
+            requestAnimationFrame(animateProgressBar);
         });
     }
     

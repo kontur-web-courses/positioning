@@ -147,7 +147,7 @@ body {
 }
 
 .progress {
-    --progress-width: 41%;
+    --progress-width: 0%;
     position: relative;
     height: 50px;
     overflow: hidden;
@@ -157,7 +157,8 @@ body {
 .progress__value {
     position: absolute;
     inset: 0 auto 0 0;
-    width: var(--progress-width);
+    width: 0;
+    overflow: hidden;
     background: #ff1e1e;
 }
 
@@ -177,6 +178,83 @@ body {
     color: #ffffff;
     z-index: 2;
     clip-path: inset(0 calc(100% - var(--progress-width)) 0 0);
+}
+
+.accordion {
+    margin-top: 28px;
+}
+
+.accordion__item + .accordion__item {
+    margin-top: 6px;
+}
+
+.accordion__input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.accordion__label {
+    position: relative;
+    display: block;
+    padding: 6px 14px 6px 24px;
+    font-size: 16px;
+    color: #4b5563;
+    background: linear-gradient(#e7e7e7, #d8d8d8);
+    border: 1px solid #c7c7c7;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.accordion__label::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    width: 0;
+    height: 0;
+    border-top: 4px solid transparent;
+    border-bottom: 4px solid transparent;
+    border-left: 6px solid #555555;
+    transform: translateY(-50%);
+    transition: transform 0.2s ease;
+}
+
+.accordion__content {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 24px;
+    border: 1px solid transparent;
+    border-top: 0;
+    border-radius: 0 0 4px 4px;
+    background: #ffffff;
+    transition: max-height 0.25s ease, padding 0.25s ease, border-color 0.25s ease;
+}
+
+.accordion__content p {
+    margin: 0;
+    line-height: 1.45;
+}
+
+.accordion__content ul {
+    margin: 14px 0 0;
+}
+
+.accordion__input:checked + .accordion__label {
+    color: #111827;
+    background: #ffffff;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.accordion__input:checked + .accordion__label::before {
+    transform: translateY(-50%) rotate(90deg);
+}
+
+.accordion__input:checked + .accordion__label + .accordion__content {
+    max-height: 220px;
+    padding: 18px 24px 20px;
+    border-color: #c7c7c7;
 }
 
 .modal-close-btn {
