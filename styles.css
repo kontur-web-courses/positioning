@@ -51,10 +51,11 @@
 .progress-fill {
     position: absolute;
     height: 100%;
+    width: 0%;
     background-color: red;
     overflow: hidden;
     z-index: 2;
-    transition: width 0.3s ease;
+    transition: width 0.3s linear;
 }
 
 .progress-text-white {

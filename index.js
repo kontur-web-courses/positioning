@@ -9,8 +9,8 @@ openButton.onclick = () => {
   progressFill.style.transition = "none";
   progressFill.style.width = "0%";
   setTimeout(() => {
-    fill.style.transition = "width 3s linear";
-    fill.style.width = "100%";
+    progressFill.style.transition = "width 3s linear";
+    progressFill.style.width = "100%";
   }, 10);
 };
 
