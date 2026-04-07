@@ -35,10 +35,12 @@
 
     <div id="modalOverlay" class="modal-overlay">
         <div class="modal-window">
-            <h2 class="modal-title">Модальное окно</h2>
-            <p class="modal-text">Фиксированная ширина 640px, высота подстраивается под контент.</p>
-            <p class="modal-text">Оверлей — затемнённый полупрозрачный фон.</p>
-            <p class="modal-text">Нажмите ESC или кликните вне окна, чтобы закрыть.</p>
+            <h2 class="modal-title">Прогресс</h2>
+            <div class="progress" aria-label="Loading progress bar">
+                <div class="progress__value"></div>
+                <span class="progress__text">Loading...</span>
+                <span class="progress__text progress__text--light">Loading...</span>
+            </div>
             <button class="modal-close-btn" id="closeModalBtn">Close</button>
         </div>
     </div>
