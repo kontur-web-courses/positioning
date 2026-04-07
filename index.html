@@ -1,12 +1,44 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Практика позиционирования</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-    <!--Верстать тут-->
-    <script src="index.js"></script>
-</body>
+    <head>
+        <meta charset="UTF-8" />
+        <title>Практика позиционирования</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <div class="block1">
+            <img class="img1" src="designs/logo4.jpeg" />
+        </div>
+        <div class="block1">
+            <img class="img1" src="designs/logo1.png" />
+        </div>
+
+        <button class="open-button">Открыть модальное окно</button>
+
+        <div class="lightbox">
+            <h2>Модальное окно</h2>
+            <button class="x-button close-button">X</button>
+            <p>Текст модального окна</p>
+            <div class="progress">
+                <h2 style="text-align: center; z-index: 1003">Loading...</h2>
+                <div class="red-line" style="overflow: hidden">
+                    <h2
+                        style="
+                            width: 52px;
+                            color: white;
+                            text-align: center;
+                            z-index: 1003;
+                            margin-left: 204px;
+                        "
+                    >
+                        Loading...
+                    </h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="overlay"></div>
+
+        <script src="index.js"></script>
+    </body>
 </html>
