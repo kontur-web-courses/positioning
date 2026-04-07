@@ -1,0 +1,229 @@
+.open-modal-btn {
+    display: block;
+    margin: 20px;
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #4a7c3f;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+}
+
+.open-modal-btn:hover {
+    background-color: #3d6835;
+}
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal {
+    position: relative;
+    width: 640px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background-color: #fff;
+    border-radius: 6px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.modal-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #333;
+    line-height: 1;
+}
+
+.modal-close:hover {
+    color: #000;
+}
+
+.modal-title {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.modal-content {
+    line-height: 1.5;
+}
+
+.accordion {
+    margin-top: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.accordion__item {
+    border-bottom: 1px solid #ddd;
+}
+
+.accordion__item:last-child {
+    border-bottom: none;
+}
+
+.accordion__checkbox {
+    display: none;
+}
+
+.accordion__header {
+    display: block;
+    padding: 12px 16px;
+    cursor: pointer;
+    font-weight: bold;
+    background-color: #f5f5f5;
+    user-select: none;
+}
+
+.accordion__header:hover {
+    background-color: #eee;
+}
+
+.accordion__arrow {
+    display: inline-block;
+    font-size: 12px;
+    margin-right: 8px;
+    transition: transform 0.2s ease;
+}
+
+.accordion__body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    padding: 0 16px;
+}
+
+.accordion__checkbox:checked + .accordion__header + .accordion__body {
+    max-height: 500px;
+    padding: 12px 16px;
+}
+
+.accordion__checkbox:checked + .accordion__header .accordion__arrow {
+    transform: rotate(90deg);
+}
+
+.logos-section {
+    display: flex;
+    gap: 40px;
+    padding: 20px;
+    align-items: flex-start;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid #ccc;
+    background-color: #ffffff;
+}
+
+.logo-japan {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.japan-circle {
+    width: 50px;
+    height: 50px;
+    background-color: #bc002d;
+    border-radius: 50%;
+}
+
+.logo-microsoft {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 4px;
+    padding: 8px;
+}
+
+.ms-square {
+    border-radius: 1px;
+}
+
+.ms-red {
+    background-color: #f25022;
+}
+
+.ms-green {
+    background-color: #7fba00;
+}
+
+.ms-blue {
+    background-color: #00a4ef;
+}
+
+.ms-yellow {
+    background-color: #ffb900;
+}
+
+.progress-bar-wrapper {
+    margin: 20px 0;
+}
+
+.progress-bar {
+    position: relative;
+    width: 100%;
+    height: 40px;
+    background-color: #bbb;
+    border-radius: 4px;
+    overflow: hidden;
+    container-type: inline-size;
+}
+
+.progress-bar-fill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    background-color: #e00;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.progress-bar-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    font-weight: bold;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.progress-bar-text-dark {
+    color: #000;
+    width: 100%;
+    z-index: 0;
+}
+
+.progress-bar-text-light {
+    color: #fff;
+    width: 100cqw;
+}
