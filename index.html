@@ -1,12 +1,77 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <title>Практика позиционирования</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!--Верстать тут-->
+<article>
+    <section class="logo logo-box1">
+        <div class="circle"></div>
+    </section>
+    <section class="logo logo-box2">
+        <div class="cube cube1"></div>
+        <div class="cube cube2"></div>
+        <div class="cube cube3"></div>
+        <div class="cube cube4"></div>
+    </section>
+    <button class="buttonOpenModal">Открыть модальное окно</button>
+
+    <div class="modalOverlay">
+        <div class="modalWindow">
+            <button class="buttonCloseModal">×</button>
+            <h2>Модальное окно</h2>
+            <p>
+                Это пример модального окна. Оно открывается по кнопке и закрывается по крестику.
+            </p>
+
+            <section class="accordion">
+                <div class="accordion-item">
+                    <input type="checkbox" id="accordion1" class="accordion-input">
+                    <label for="accordion1" class="accordion-label">📘 Что такое аккордеон?</label>
+                    <div class="accordion-content">
+                        <p>Аккордеон (accordion) — это вертикальный набор раскрывающихся блоков. При клике на заголовок
+                            открывается панель с содержимым. Обычно реализуется на JavaScript, но здесь мы используем
+                            только CSS и псевдокласс <code>:checked</code>.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <input type="checkbox" id="accordion2" class="accordion-input">
+                    <label for="accordion2" class="accordion-label">⚙️ Как работает :checked?</label>
+                    <div class="accordion-content">
+                        <p>Скрытый чекбокс переключается при клике на <code>&lt;label&gt;</code>. Когда чекбокс отмечен
+                            (<code>:checked</code>), соседний блок с содержимым получает свойство
+                            <code>max-height</code> с конкретным значением, и он плавно появляется. Так достигается
+                            анимация без единой строчки JS.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <input type="checkbox" id="accordion3" class="accordion-input">
+                    <label for="accordion3" class="accordion-label">🎨 Преимущества подхода</label>
+                    <div class="accordion-content">
+                        <p>Этот метод легковесный, не требует загрузки скриптов, работает даже при отключённом
+                            JavaScript. Подходит для FAQ, справочных разделов, мобильных меню. Главное — правильно
+                            подобрать значение <code>max-height</code>, чтобы анимация была плавной.</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="progressWrapper">
+                <div class="progressBar">
+                    <div class="progressText">Loading...</div>
+
+                    <div class="progressClip">
+                        <div class="progressText progressTextWhite">Loading...</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="index.js"></script>
+</article>
 </body>
 </html>
