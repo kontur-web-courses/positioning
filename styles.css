@@ -1,0 +1,191 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+.page {
+    padding: 40px 20px;
+}
+
+
+
+.logos {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.logos__item {
+    width: 100px;
+    height: 100px;
+    background: #f3f3f3;
+    border: 1px solid #dddddd;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.logo-circle {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #c80032;
+    position: absolute;
+    top: 15px;
+    left: 15px;
+}
+
+.logo-windows {
+    width: 64px;
+    height: 64px;
+    position: absolute;
+    top: 18px;
+    left: 18px;
+}
+
+.logo-windows__part {
+    width: 28px;
+    height: 28px;
+    position: absolute;
+}
+
+.logo-windows__part--1 {
+    top: 0;
+    left: 0;
+    background: #f45d22;
+}
+
+.logo-windows__part--2 {
+    top: 0;
+    right: 0;
+    background: #86cf2a;
+}
+
+.logo-windows__part--3 {
+    bottom: 0;
+    left: 0;
+    background: #17a7df;
+}
+
+.logo-windows__part--4 {
+    bottom: 0;
+    right: 0;
+    background: #f2c10f;
+}
+
+
+
+.open-modal-button {
+    padding: 12px 18px;
+    border: none;
+    background: #2f7edb;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.open-modal-button:hover {
+    background: #2269bb;
+}
+
+
+
+.lightbox {
+    display: none;
+}
+
+.lightbox--open {
+    display: block;
+}
+
+.lightbox__overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 10;
+}
+
+.lightbox__modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 640px;
+    max-width: calc(100% - 40px);
+    padding: 30px 24px 24px;
+    box-sizing: border-box;
+    background: #ffffff;
+    transform: translate(-50%, -50%);
+    z-index: 11;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.lightbox__close {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    border: none;
+    background: transparent;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.lightbox__title {
+    margin: 0 0 16px;
+    font-size: 28px;
+}
+
+.lightbox__text {
+    margin: 0 0 20px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+
+.progress {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    background: #bfbfbf;
+    overflow: hidden;
+}
+
+.progress__fill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: red;
+}
+
+.progress__label {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    white-space: nowrap;
+}
+
+.progress__text {
+    font-size: 26px;
+    line-height: 1;
+}
+
+.progress__text--black {
+    color: black;
+}
+
+.progress__text--white {
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: white;
+    width: 0;
+    overflow: hidden;
+}
