@@ -1,7 +1,19 @@
-/*
-    Изменить элементу цвет и ширину можно вот так:
+const openBtn = document.querySelector('#openModal');
+const closeBtn = document.querySelector('#closeModal');
+const overlay = document.querySelector('#modalOverlay');
+const progressFill = document.querySelector("#progressFill")
 
-    const element = document.querySelector('.myElement');
-    element.style.color = 'red';
-    element.style.width = '300px';
-*/
+openBtn.addEventListener('click', function() {
+    overlay.classList.add('active');
+
+    progressFill.style.width = '0%';
+
+    setTimeout(() => {
+        progressFill.style.width = '90%';
+    }, 100);
+});
+
+closeBtn.addEventListener('click', function() {
+    overlay.classList.remove('active');
+});
+
