@@ -1,12 +1,62 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <title>Практика позиционирования</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!--Верстать тут-->
-    <script src="index.js"></script>
+<div class="image-container">
+    <div class="windows-image">
+        <div class="windows-square" style="background-color: red;"></div>
+        <div class="windows-square" style="background-color: green;"></div>
+        <div class="windows-square" style="background-color: cyan;"></div>
+        <div class="windows-square" style="background-color: yellow;"></div>
+    </div>
+</div>
+
+<div class="image-container">
+    <div class="japan"></div>
+</div>
+
+<button id="openModalBtn" class="open-btn">Открыть модальное окно</button>
+
+<div id="overlay" class="overlay hidden">
+    <div class="modal">
+        <button
+                id="closeModalBtn"
+                class="close-btn"
+                aria-label="Закрыть модальное окно"
+        >
+            &times;
+        </button>
+
+        <h2 class="modal-title">Модальное окно</h2>
+        <p class="modal-text">Loading progress</p>
+
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+
+            <div class="progress-text progress-text-black">Loading...</div>
+            <div class="progress-text progress-text-white" id="progressTextWhite">Loading...</div>
+        </div>
+    </div>
+</div>
+
+<div class="accordeon">
+    <div class="accordeon-head">→ section1</div>
+    <div class="accordeon-content" style="display: none;">
+        dk;o;fhsdhuisdfhvuidfhvudfhvodsfhb
+    </div>
+</div>
+
+<div class="accordeon">
+    <div class="accordeon-head">→ section2</div>
+    <div class="accordeon-content" style="display: none;">
+        dfgiogpidrgjtejgthtrh
+    </div>
+</div>
+
+<script src="index.js"></script>
 </body>
 </html>
