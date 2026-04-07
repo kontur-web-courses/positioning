@@ -26,14 +26,19 @@ lightbox.addEventListener('click', (e) => {
 });
 
 openBtn.addEventListener('click', () => {
-    const element = document.getElementById('progressBar');
-    const parentElement = document.getElementById('progressContainer');
+    const progressBar = document.querySelector('#progressBar');
 
-    let width = 0;
-    const maxWidth = parentElement.offsetWidth;
+    let progress = 0;
+    const duration = 3000;
+    const interval = 20;
+    const step = 100 / (duration / interval);
 
-    setInterval(() => {
-        width += maxWidth / 3;
-        element.style.width = width + "px";
-    }, 1000);
+    const timer = setInterval(() => {
+        progress += step;
+        if (progress >= 100) {
+            progress = 100;
+            clearInterval(timer);
+        }
+        progressBar.style.width = progress + "%";
+    }, interval);
 });

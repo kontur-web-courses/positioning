@@ -88,18 +88,20 @@
 .progress-bar{
     position: absolute;
     top : 0;
-    left: 0;
     text-align: center;
     width : 0;
     height : 100%;
     background: red;
+    overflow: hidden;
 }
 
 .text{
     position: absolute;
-    width: 100%;
-    line-height: 20px;
-    text-align: center;
+    color: black;
+}
+
+.text-not-normal{
     color: white;
-    mix-blend-mode: difference;
+    position: absolute;
+    z-index: 2;
 }
